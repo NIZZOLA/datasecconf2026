@@ -1,37 +1,24 @@
-# MVP Conf Sorocaba 2026
+Data & Sec Conference 2026
 
-Material da palestra **"Criando aplicações profissionais com .NET + Agent Framework + Microsoft Foundry"**, apresentada no **MVPConf Regional Sorocaba – Edição 2026**.
+Palestra no Data & Sec Conference Community: .NET para criação de Agentes, Workflow e MCPs com Agent Framework + Microsoft Foundry.
 
-## A palestra
+Sobre o evento
 
-| | |
-|---|---|
-| **Título** | Criando aplicações profissionais com .NET + Agent Framework + Microsoft Foundry |
-| **Data** | 12/06/2026 |
-| **Horário** | 09h00 – 09h40 |
-| **Palestrante** | Marcio Rogério Nizzola |
-| **Modalidade** | Presencial |
-| **Local** | UNISO – Câmpus Cidade Universitária Prof. Aldo Vannucchi, Sorocaba-SP |
-| **Sala** | BLF-211 (Bloco F, sala 211, 2º piso) |
+O Data & Sec Conference Community começou, hein!
 
-**Resumo:** como criar soluções agênticas em .NET com Microsoft AI Foundry e Agent Framework, incluindo multiagentes, memória e RAG.
+O Data & Sec Conference Community reúne a comunidade em um dia repleto de conteúdo sobre Inteligência Artificial, Dados, Segurança e Arquitetura em Nuvem. É um evento online, gratuito, com grandes especialistas compartilhando experiências, demonstrações práticas e tendências que estão transformando o mercado.
 
-## Links
+📅 Data: 16/06/2026 (16 de Junho)
+🕙 Início: às 09h00
+💻 Formato: online e gratuito
+▶️ Transmissão: YouTube
+🎟️ Inscrição: www.datasecconf.com.br
 
-- Evento: [MVPConf Regional Sorocaba – Junho](https://portal.mvpconf.com.br/regional/sorocaba/junho)
-- Página da palestra: [Criando aplicações profissionais com .NET + Agent Framework + Microsoft Foundry](https://portal.mvpconf.com.br/regional/sorocaba/junho/talks/4ded2f11-4b30-41ef-9193-18ee5ed94dd1)
-- Apresentação (PPTX): [MVP CONF REGIONAL SOROCABA-MRNIZZOLA.pptx](docs/MVP%20CONF%20REGIONAL%20SOROCABA-MRNIZZOLA.pptx)
+Tema da palestra
 
-## Conteúdo do repositório
+Como construir soluções de IA com .NET usando o Microsoft Agent Framework e o Microsoft Foundry:
 
-| Pasta | Descrição |
-|---|---|
-| [`docs/`](docs) | Slides da apresentação (PPTX) |
-| [`src/MAF_Multiagent/`](src/MAF_Multiagent) | Demos 1 a 5 com Microsoft Agent Framework (`Demo.One` … `Demo.Five`), cada uma com seu próprio README |
-| [`src/Multiagent/FoundryAgent/`](src/Multiagent/FoundryAgent) | Exemplo de multiagentes com Foundry |
-| [`src/NizzolaMAFSamples/`](src/NizzolaMAFSamples) | Exemplos adicionais de Agent Framework (function tools) |
-| [`src/mvp-conf-sorocaba-2026.sln`](src/mvp-conf-sorocaba-2026.sln) | Solution .NET |
-
-## Como executar
-
-Abra a solution `src/mvp-conf-sorocaba-2026.sln` e configure as credenciais/endpoints do modelo (por exemplo em `appsettings.json` ou nos READMEs de cada demo) antes de executar o projeto desejado.
+Criação de Agentes de IA
+Orquestração de Workflows
+Integração de ferramentas via MCP (Model Context Protocol)
+Publicação e operação com Microsoft Foundry
